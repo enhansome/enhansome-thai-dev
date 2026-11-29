@@ -25,7 +25,7 @@
 * [gluons/vue-thailand-address](https://github.com/gluons/vue-thailand-address) ⭐ 65 | 🐛 15 | 🌐 TypeScript | 📅 2025-08-19 - Thai address input for Vue (JavaScript && Vue.js)
 * [vue-thailand-address](https://github.com/gluons/vue-thailand-address) ⭐ 65 | 🐛 15 | 🌐 TypeScript | 📅 2025-08-19 - ตัวช่วยกรอกที่อยู่ของไทย สำหรับ Vue
 * [greatfriends/ThaiBahtText](https://github.com/greatfriends/ThaiBahtText) ⭐ 41 | 🐛 15 | 🌐 JavaScript | 📅 2020-10-01 - แปลง "121.50 บาท" --> "หนึ่งร้อยยี่สิบเอ็ดบาทห้าสิบสตางค์" (C# || Visual Basic && Javascript)
-* [thanakan](https://github.com/codustry/thanakan) ⭐ 37 | 🐛 8 | 🌐 Python | 📅 2023-12-15 - Python Interface for Thai Bank API, KBANK, SCB, QR Code and slip verification.
+* [thanakan](https://github.com/codustry/thanakan) ⭐ 38 | 🐛 8 | 🌐 Python | 📅 2023-12-15 - Python Interface for Thai Bank API, KBANK, SCB, QR Code and slip verification.
 * [kittinan/thai-handwriting-number](https://github.com/kittinan/thai-handwriting-number) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2023-06-26 - Thai handwriting number dataset (Python)
 * [thaifin](https://github.com/ninyawee/thaifin) ⭐ 25 | 🐛 7 | 🌐 Python | 📅 2026-07-07 - ดึงข้อมูลพื้นฐานหุ้น (Python)
 * [codeforthailand/Thai-Citizen-ID-Validator](https://github.com/codeforthailand/Thai-Citizen-ID-Validator) ⭐ 22 | 🐛 1 | 🌐 JavaScript | 📅 2017-01-18 - ตรวจสอบเลขประจำตัวประชาชน (JavaScript)
@@ -104,4 +104,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

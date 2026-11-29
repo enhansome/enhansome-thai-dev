@@ -351,7 +351,7 @@
             "open_issues": 8,
             "owner": "codustry",
             "repo": "thanakan",
-            "stars": 37,
+            "stars": 38,
             "topics": [
               "hacktoberfest"
             ]
@@ -644,7 +644,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:55:35.612Z",
+    "last_updated": "2026-11-29T21:17:54.517Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome technical libraries/articles/resources in Thai",
@@ -653,7 +653,7 @@
       "language": null,
       "license": "Unlicense",
       "last_commit": "2026-11-21T17:55:22Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "unnawut",
       "repo": "awesome-thai-dev",
       "stars": 141,
