@@ -12,14 +12,14 @@
 
 *เฉพาะไลบรารี่ที่เหมาะแก่การศึกษาเพื่อทำความเข้าใจสถาปัตยกรรม อัลกอริธึม หรือแนวคิดแก้ไขปัญหาในบริบทของคนไทย สังคมไทย หรือประเทศไทย หรือไลบรารี่ของคนไทยที่ได้รับความนิยมในระดับนานาชาติ*
 
-* [lvarayut/relay-fullstack](https://github.com/lvarayut/relay-fullstack) ⭐ 977 | 🐛 6 | 🌐 JavaScript | 📅 2017-11-25 - Modern Relay Starter Kit
+* [lvarayut/relay-fullstack](https://github.com/lvarayut/relay-fullstack) ⭐ 976 | 🐛 6 | 🌐 JavaScript | 📅 2017-11-25 - Modern Relay Starter Kit
 * [earthchie/jquery.Thailand.js](https://github.com/earthchie/jquery.Thailand.js) ⭐ 696 | 🐛 7 | 🌐 HTML | 📅 2024-08-31 - ตัวช่วยกรอกที่อยู่ที่ดีที่สุดในไทย ไม่ต้องใช้ Server Side! (JavaScript) :star:
-* [lvarayut/javascript-style-guide](https://github.com/lvarayut/javascript-style-guide) ⭐ 453 | 🐛 0 | 📅 2022-06-16 - คู่มือแนะนำสไตล์การเขียนจาวาสคริปต์ (JavaScript Style Guide)
+* [lvarayut/javascript-style-guide](https://github.com/lvarayut/javascript-style-guide) ⭐ 452 | 🐛 0 | 📅 2022-06-16 - คู่มือแนะนำสไตล์การเขียนจาวาสคริปต์ (JavaScript Style Guide)
 * [rkcosmos/deepcut](https://github.com/rkcosmos/deepcut) ⭐ 426 | 🐛 6 | 🌐 Python | 📅 2020-10-23 - A Thai word tokenization library using Deep Neural Network (Python) :star:
-* [kobkrit/nlp\_thai\_resources](https://github.com/kobkrit/nlp_thai_resources) ⭐ 396 | 🐛 7 | 📅 2026-11-22 - 30+ collections of Thai Natural Language Processing libraries.
+* [kobkrit/nlp\_thai\_resources](https://github.com/kobkrit/nlp_thai_resources) ⭐ 397 | 🐛 7 | 📅 2026-11-22 - 30+ collections of Thai Natural Language Processing libraries.
 * [dtinth/promptpay-qr](https://github.com/dtinth/promptpay-qr) ⭐ 329 | 🐛 43 | 🌐 JavaScript | 📅 2023-01-24 - Mobile web app, command line app, and JavaScript library to generate QR Code payload for PromptPay (JavaScript && HTML && CSS) :star:
 * [Cerberus/Thailand-Address](https://github.com/Cerberus/Thailand-Address) ⭐ 148 | 🐛 1 | 📅 2024-10-04 - ข้อมูลจังหวัด, อำเภอ, ตำบล, รหัสไปรษณีย์และภูมิภาค ของประเทศไทย (SQL || JSON)
-* [ETDA/e-TaxInvoice-PDFgen](https://github.com/ETDA/e-TaxInvoice-PDFgen) ⭐ 146 | 🐛 9 | 🌐 C# | 📅 2023-12-25 - โปรแกรมสร้างใบกํากับภาษีในรูปแบบ PDF/A-3 (C#)
+* [ETDA/e-TaxInvoice-PDFgen](https://github.com/ETDA/e-TaxInvoice-PDFgen) ⭐ 145 | 🐛 9 | 🌐 C# | 📅 2023-12-25 - โปรแกรมสร้างใบกํากับภาษีในรูปแบบ PDF/A-3 (C#)
 * [codesanook/thailand-administrative-division-province-district-subdistrict-sql](https://github.com/codesanook/thailand-administrative-division-province-district-subdistrict-sql) ⭐ 132 | 🐛 6 | 📅 2021-10-04 - ฐานข้อมูล จังหวัด อำเภอ ตำบล ละติจูด ลองจิจูด
 * [rathpanyowat/Thai-zip-code-latitude-and-longitude](https://github.com/rathpanyowat/Thai-zip-code-latitude-and-longitude) ⭐ 89 | 🐛 0 | 📅 2026-09-21 - รวมพิกัด lat, long ตามรหัสไปรษณีย์ (JSON || Excel)
 * [gluons/vue-thailand-address](https://github.com/gluons/vue-thailand-address) ⭐ 65 | 🐛 15 | 🌐 TypeScript | 📅 2025-08-19 - Thai address input for Vue (JavaScript && Vue.js)
@@ -27,13 +27,17 @@
 * [greatfriends/ThaiBahtText](https://github.com/greatfriends/ThaiBahtText) ⭐ 41 | 🐛 15 | 🌐 JavaScript | 📅 2020-10-01 - แปลง "121.50 บาท" --> "หนึ่งร้อยยี่สิบเอ็ดบาทห้าสิบสตางค์" (C# || Visual Basic && Javascript)
 * [thanakan](https://github.com/codustry/thanakan) ⭐ 38 | 🐛 8 | 🌐 Python | 📅 2023-12-15 - Python Interface for Thai Bank API, KBANK, SCB, QR Code and slip verification.
 * [kittinan/thai-handwriting-number](https://github.com/kittinan/thai-handwriting-number) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2023-06-26 - Thai handwriting number dataset (Python)
-* [thaifin](https://github.com/ninyawee/thaifin) ⭐ 25 | 🐛 7 | 🌐 Python | 📅 2026-07-07 - ดึงข้อมูลพื้นฐานหุ้น (Python)
+* [thaifin](https://github.com/ninyawee/thaifin) ⭐ 26 | 🐛 7 | 🌐 Python | 📅 2026-07-07 - ดึงข้อมูลพื้นฐานหุ้น (Python)
 * [codeforthailand/Thai-Citizen-ID-Validator](https://github.com/codeforthailand/Thai-Citizen-ID-Validator) ⭐ 22 | 🐛 1 | 🌐 JavaScript | 📅 2017-01-18 - ตรวจสอบเลขประจำตัวประชาชน (JavaScript)
 * [pythainav](https://github.com/ninyawee/pythainav) ⭐ 16 | 🐛 17 | 🌐 Python | 📅 2026-11-15 - ดึงข้อมูลกองทุนไทย (Python)
 * [Siam-Lottery/thai-lottery-widget](https://github.com/Siam-Lottery/thai-lottery-widget) ⭐ 10 | 🐛 0 | 🌐 PHP | 📅 2019-05-25 - โค้ดตรวจหวย (PHP)
-* [pythaiidcard](https://github.com/ninyawee/pythaiidcard) ⭐ 8 | 🐛 11 | 🌐 Python | 📅 2026-05-09 - อ่านข้อมูลบัตรประชาชนไทยด้วย smartcard reader (Python)
-* [klanarongz2009-sketch/ter-ai](https://github.com/klanarongz2009-sketch/ter-ai) ⭐ 2 | 🐛 7 | 🌐 Python | 📅 2026-11-22 - Offline-first Thai intent routing with typo tolerance (Python; CPU-only, no runtime dependencies). [v0.18.3](https://github.com/klanarongz2009-sketch/ter-ai/releases/tag/v0.18.3) ⭐ 2 | 🐛 7 | 🌐 Python | 📅 2026-11-22
+* [GeoThai/data](https://github.com/GeoThai/data) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-24 - ข้อมูลจังหวัด อำเภอ ตำบล และรหัสไปรษณีย์ตามรหัสกรมการปกครอง ตรวจเทียบ 7 แหล่ง พร้อม HTTP API แพ็กเกจ npm และ PyPI ดูทั้งหมดที่ [geothai.fasu.dev](https://geothai.fasu.dev) (JSON || CSV || Excel || SQLite || TypeScript || Python)
+* [pythaiidcard](https://github.com/ninyawee/pythaiidcard) ⚠️ Archived - อ่านข้อมูลบัตรประชาชนไทยด้วย smartcard reader (Python)
+* [klanarongz2009-sketch/ter-ai](https://github.com/klanarongz2009-sketch/ter-ai) ⭐ 2 | 🐛 11 | 🌐 Python | 📅 2027-01-01 - Offline-first Thai intent routing with typo tolerance (Python; CPU-only, no runtime dependencies). [v0.18.3](https://github.com/klanarongz2009-sketch/ter-ai/releases/tag/v0.18.3) ⭐ 2 | 🐛 11 | 🌐 Python | 📅 2027-01-01
 * [konjingjing](https://github.com/ninyawee/konjingjing) ⭐ 2 | 🐛 0 | 🌐 Rust | 📅 2025-12-14 - hyper-fast Python module for validating Thai Citizen Card ID written in Rust
+* [magbizcloud/thai-tax](https://github.com/magbizcloud/thai-tax) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-30 - สูตรภาษีไทย: VAT ภาษีหัก ณ ที่จ่าย กำหนดยื่นแบบ และเงินเพิ่มยื่นภาษีช้า คิดเป็นสตางค์ ไม่มี dependency (JavaScript)
+* [nuttakulsv/thailand-map](https://github.com/nuttakulsv/thailand-map) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-25 - แผนที่ประเทศไทย 77 จังหวัด 928 อำเภอ พร้อมเว็บระบายสีแผนที่จากตาราง Excel (TypeScript || SVG || GeoJSON || TopoJSON)
+* [nuttakulsv/thai-lottery-api](https://github.com/nuttakulsv/thai-lottery-api) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-25 - ผลสลากกินแบ่งรัฐบาลย้อนหลังถึงปี 2553 เป็น JSON ไม่ต้องใช้คีย์ พร้อมฟังก์ชันตรวจสลาก (TypeScript || JSON)
 * [borisat](https://github.com/ninyawee/borisat) ⚠️ Archived - ดึงข้อมูลชื่อและที่อยู่บริษัทจากเลขที่ประจำตัวผู้เสียภาษี (Python)
 * [elysiajs](https://elysiajs.com/) - TypeScript framework supercharged by Bun, โดยคุณ [SaltyAom](https://github.com/SaltyAom)
 
@@ -104,4 +108,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
